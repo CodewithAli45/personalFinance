@@ -1,0 +1,40 @@
+/* Header Styles */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255,255,255,0.7);
+  box-shadow: 0 2px 8px rgba(120, 60, 120, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+}
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #b23a48;
+  font-family: 'Georgia', serif;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.header-name {
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 500;
+}
+.header-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #b23a48;
+}

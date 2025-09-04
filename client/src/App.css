@@ -1,0 +1,30 @@
+/* Global Styles for Full View Experience */
+html, body, #root {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+	background: radial-gradient(circle at 60% 40%, #d1b3e0 0%, #f7e7e7 100%);
+	min-height: 100vh;
+	box-sizing: border-box;
+}
+
+* {
+	box-sizing: inherit;
+}
+
+a {
+	color: #b23a48;
+	text-decoration: none;
+}
+a:hover {
+	text-decoration: underline;
+}
+
+/* Utility classes */
+.centered {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+}
